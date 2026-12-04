@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu | Biryani, Dosa &amp; More | Delicious Bites</title>
+  <meta name="description" content="Explore the Delicious Bites restaurant menu in Madurai, including South Indian favourites, biryani, starters, main courses and desserts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.com/Eapl2k2o/restaurant-website/menu.html">
+  <meta name="theme-color" content="#17251f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="logo" href="index.html"><span class="logo-mark">DB</span><span>Delicious<span class="logo-accent"> Bites</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a class="active" href="menu.html" aria-current="page">Menu</a></li><li><a href="contact.html">Contact</a></li><li><a class="nav-cta" href="contact.html#reservation">Book a Table</a></li></ul>
+  </nav></header>
+  <main id="main">
+    <section class="page-hero menu-hero"><div class="container"><p class="eyebrow light">MADE FRESH, SERVED WITH LOVE</p><h1>A menu full of<br><em>good things.</em></h1><p>Find a new favourite or enjoy a classic you already love.</p></div></section>
+    <section class="section"><div class="container">
+      <div class="section-heading centered"><div><p class="eyebrow">EXPLORE OUR DISHES</p><h2>Something for <em>every appetite</em></h2><p class="section-subtitle">Sample menu for this practice website. Prices and availability are illustrative.</p></div></div>
+      <div class="filter-bar" role="group" aria-label="Filter menu items">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="south-indian" aria-pressed="false">South Indian</button>
+        <button class="filter-btn" data-filter="biryani" aria-pressed="false">Biryani</button>
+        <button class="filter-btn" data-filter="starters" aria-pressed="false">Starters</button>
+        <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card" data-category="biryani"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80" alt="Chicken biryani with fragrant rice" loading="lazy"><div class="menu-card-body"><div><h3>Chicken Biryani</h3><p>Spiced rice, tender chicken and fresh herbs.</p></div><strong>₹220</strong></div></article>
+        <article class="menu-card" data-category="south-indian"><img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=80" alt="Masala dosa served with chutney" loading="lazy"><div class="menu-card-body"><div><h3>Masala Dosa</h3><p>Crisp dosa with potato masala and chutneys.</p></div><strong>₹90</strong></div></article>
+        <article class="menu-card" data-category="starters"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80" alt="Crispy fried chicken starter" loading="lazy"><div class="menu-card-body"><div><h3>Crispy Chicken</h3><p>Crunchy, seasoned bites served hot.</p></div><strong>₹180</strong></div></article>
+        <article class="menu-card" data-category="biryani"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80" alt="Vegetable biryani with spices" loading="lazy"><div class="menu-card-body"><div><h3>Veg Biryani</h3><p>Aromatic basmati rice with seasonal vegetables.</p></div><strong>₹160</strong></div></article>
+        <article class="menu-card" data-category="south-indian"><img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80" alt="Traditional South Indian idli and sambar" loading="lazy"><div class="menu-card-body"><div><h3>Idli &amp; Sambar</h3><p>Soft steamed idlis with sambar and chutney.</p></div><strong>₹70</strong></div></article>
+        <article class="menu-card" data-category="starters"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Golden vegetable samosas" loading="lazy"><div class="menu-card-body"><div><h3>Veg Samosa</h3><p>Golden pastry filled with spiced vegetables.</p></div><strong>₹60</strong></div></article>
+        <article class="menu-card" data-category="desserts"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="Ice cream dessert served in a bowl" loading="lazy"><div class="menu-card-body"><div><h3>Ice Cream</h3><p>A cool, creamy finish to your meal.</p></div><strong>₹80</strong></div></article>
+        <article class="menu-card" data-category="desserts"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate cake dessert slice" loading="lazy"><div class="menu-card-body"><div><h3>Chocolate Cake</h3><p>Soft chocolate cake for a sweet treat.</p></div><strong>₹110</strong></div></article>
+      </div>
+      <p class="menu-note">Please inform our team about food allergies before ordering. Menu items and prices are examples for this demo project.</p>
+    </div></section>
+    <section class="feature-band"><div class="container feature-content"><div><p class="eyebrow light">READY TO JOIN US?</p><h2>Your favourite seat<br><em>is waiting.</em></h2></div><a class="btn btn-primary" href="contact.html#reservation">Reserve a Table</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div><a class="logo footer-logo" href="index.html"><span class="logo-mark">DB</span><span>Delicious<span class="logo-accent"> Bites</span></span></a><p>Good food brings people together. Come hungry, leave happy.</p></div>
+    <div><h3>Explore</h3><a href="about.html">Our story</a><a href="menu.html">Food menu</a><a href="contact.html">Contact us</a></div>
+    <div><h3>Visit us</h3><p>Anna Nagar, Madurai,<br>Tamil Nadu 625020</p><a href="tel:+919876543210">+91 98765 43210</a></div>
+    <div><h3>Opening hours</h3><p>Monday – Sunday<br>11:00 AM – 10:30 PM</p></div>
+  </div><div class="container footer-bottom"><span>© <span data-year></span> Delicious Bites. All rights reserved.</span><span>Made with care in Madurai.</span></div></footer>
+</body>
+</html>
